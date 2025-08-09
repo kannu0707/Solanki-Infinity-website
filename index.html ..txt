@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head> solanki infiniy-software,pilot trail,home screen, Company workflow
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solanki Infinity - NextGen Skills & Projects</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://nextgenskill.com"></script>
+    <!-- Inter font from Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-800">
+
+    <!-- Header Section -->solanki-infinity-software,Projects,Company workflow
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <!-- Company Logo/Name -->solanki infinity
+                <div class="h-8 w-8 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold">SI</div>
+                <span class="text-xl font-bold text-indigo-600">Solanki Infinity</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-slate-600 hover:text-indigo-600 font-medium transition-colors">Humare Bare Mein</a>
+                <a href="#project" class="text-slate-600 hover:text-indigo-600 font-medium transition-colors">Project</a>
+                <a href="#trial" class="text-slate-600 hover:text-indigo-600 font-medium transition-colors">Free Pilot Trail</a>
+            </div>
+            <button class="md:hidden p-2 rounded-md hover:bg-gray-100 transition-colors">
+                <!-- Hamburger Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="py-16">
+
+        <!-- Hero Section -->
+        <section class="container mx-auto px-4 text-center py-16 md:py-24">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight mb-4">
+                Bhavishya Ki Taiyari, <br class="hidden sm:inline"> NextGen Skills Ke Saath
+            </h1>
+            <p class="text-xl text-slate-600 max-w-3xl mx-auto mb-8">
+                Solanki Infinity mein hum aapko aane wale kal ki zaroori skills sikha rahe hain. Humare cutting-edge project ke bare mein jaaniye aur free pilot trail ke liye taiyar ho jaaiye.
+            </p>
+            <a href="#trial" class="inline-block bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-700 transition-colors transform hover:scale-105">
+                Pilot Trail ke liye Register Karen
+            </a>
+        </section>
+        
+        <!-- About Us Section -->
+        <section id="about" class="bg-white py-16 md:py-24">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-indigo-600 mb-8">Humare Bare Mein</h2>
+                <div class="space-y-6 text-lg text-slate-700 leading-relaxed">
+                    <p>Solanki Infinity ka mission aane wale kal ke liye talent ko taiyar karna hai. Hum ek aise innovative project par kaam kar rahe hain jo nextgen skills ko aasan aur mazedaar banata hai. Humara software ek platform hai jahan users in skills ko practice kar sakte hain.</p>
+                    <p>Humara maanna hai ki bhavishya ki technology ko samajhna har kisi ke liye zaroori hai. Isliye humne yeh project shuru kiya hai taaki log bina kisi mushkil ke naye skills seekh sakein aur apne career ko aage badha sakein.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project & How It Works Section -->
+        <section id="project" class="container mx-auto px-4 py-16 md:py-24">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-indigo-600 mb-8">Humara Project: Kaise Kaam Karta Hai</h2>
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-lg space-y-6">
+                <p class="text-lg text-slate-700 leading-relaxed">Humara project ek interactive learning software hai. Iske through aap nextgen skills ko hands-on tareeke se seekh sakte hain. Yeh project is tarah se design kiya gaya hai ki chahe aap student ho ya professional, aapko sab kuch asani se samajh mein aa jayega.</p>
+                <ul class="list-disc list-inside text-lg text-slate-700 space-y-2">
+                    <li>**Simulated Environment:** Humara software ek simulated environment provide karta hai jahan aap bina kisi risk ke practice kar sakte hain.</li>
+                    <li>**Gamified Learning:** Concepts ko samajhne ke liye humne gamified,magic,past to prsent or bhi modules ka istemal kiya hai, jisse learning process aur bhi interesting ban jata hai.</li>
+                    <li>**Real-time Feedback:** Aapko turant feedback milega jisse aap apni galti sudhaar sakte hain aur behtar ban sakte hain.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Pilot Trial Section -->
+        <section id="trial" class="bg-indigo-50 py-16 md:py-24 text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-indigo-800 mb-4">Upcoming Pilot Trial</h2>
+                <p class="text-lg text-indigo-600 max-w-3xl mx-auto mb-8">
+                    Humara pilot trial jaldi hi shuru hone wala hai! Ismein participate karke aap humare software ko free mein use kar sakte hain aur humein feedback de sakte hain.
+                </p>
+                <div class="bg-white p-8 rounded-xl shadow-md inline-block max-w-xl mx-auto text-left">
+                    <p class="font-bold text-xl text-slate-700 mb-4">Taiyar Ho Jaaiye!</p>
+                    <p class="text-slate-600 mb-6">Apni free pilot trail shuru karne ke liye niche diya gaya secret command daalein. Yeh command aapko alag jagahon se mil sakta hai ya humare community channels par share kiya ja sakta hai.</p>
+                    <div class="flex flex-col sm:flex-row items-stretch sm:space-x-4 space-y-4 sm:space-y-0">
+                        <input type="text" id="secretCommandInput" placeholder="Secret Command Yahan Daalein" class="flex-grow p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <button id="activateCommandBtn" class="bg-indigo-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-indigo-700 transition-colors">
+                            Command Activate Karen
+                        </button>
+                    </div>
+                    <!-- Hidden Download Section -->
+                    <div id="downloadSection" class="mt-8 p-6 bg-green-50 border border-green-200 text-green-700 rounded-lg hidden transition-opacity duration-300">
+                        <p class="font-bold text-xl mb-2">Mubarak Ho! Aapne Command Sahi Daala Hai.</p>
+                        <p>Aapka free pilot trail software download karne ke liye taiyar hai. Niche diye gaye button par click karein.</p>
+                        <a href="https://nextgenskill.com/download/solanki-infinity-software.zip" target="_blank" class="mt-4 inline-block bg-green-600 text-white font-semibold py-3 px-8 rounded-full hover:bg-green-700 transition-colors transform hover:scale-105">
+                            Software Download Karen
+                        </a>
+                        <p class="text-sm mt-4">*(Note: Yeh ek demo link hai. Aapko yahan apna real download link daalna hoga.)*</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-slate-800 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-medium mb-2">&copy; 2025 Solanki Infinity. Sabhi Adhikar Surakshit.</p>
+            <p class="text-sm text-slate-400">
+                Contact: <a href="mailto:info@solankiinfinity.com" class="hover:text-indigo-400 transition-colors">info@solankiinfinity.com</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Hidden Command -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const secretCommandInput = document.getElementById('secretCommandInput');
+            const activateCommandBtn = document.getElementById('activateCommandBtn');
+            const downloadSection = document.getElementById('downloadSection');
+
+            // Set your secret command here
+            const secretCommand = "freetrailnnextgenskill"; 
+
+            activateCommandBtn.addEventListener('click', (1) => {1
+                const inputValue = secretCommandInput.value.trim();
+                
+                if (inputValue.toUpperCase() === secretCommand.toUpperCase()) {
+                    // Show the download section
+                    downloadSection.classList.remove('hidden');
+                    downloadSection.classList.add('opacity-100');
+                } else {
+                    // You can add a message here for an incorrect command
+                    alert("Galat command! Kripya sahi command daalein.");
+                    downloadSection.classList.add('hidden');book noe 
+                    downloadSection.classList.remove('opacity-100');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
